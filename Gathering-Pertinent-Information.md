@@ -29,5 +29,40 @@ by many small-scale industries and in-house industries
 where conveyor system is not accessible.
 
 ***
-**What are existing solutions for box transfer machine:**
-![Box Transfer Machine](https://images.app.goo.gl/RSNEYmCx3BKmLidU9)
+**LINKAGE MECHANISM:**
+Linkage Mechanism is an assembly of joints and links 
+connected to manage forces and movement to produce linear 
+momentum. In a linkage mechanism starting momentum 
+after the motor is achieved by structural connection of two 
+or more levers together or a single triangular shaped plate. 
+Linkages can be designed to change the direction of a force 
+here circular motion is converted into linear motion. Many 
+different fasteners are used to connect linkages together yet 
+allow them to move freely such as pins, end-threaded bolts 
+with nuts, and loosely fitted rivets. The connections between 
+links are providing ideal movement, pure rotation or sliding 
+for example, and are called joints. A linkage modeled as a 
+network of rigid links and ideal joints is called a kinematic 
+chain.
+
+***
+**PUSH-PULL LINKAGE:**
+The box moving mechanism has a simple mechanism 
+and is operated with a crank and links arrangement. Here the 
+electric motor rotary motion is converted into the To and 
+Fro motion or linear motion of the link. the output link 
+moves in the same direction as the input link. Technically 
+classed as an eight-bar linkage, it can be rotated through 
+360° without changing its function. The rotary motion is 
+converted into linear motion by the crank and 
+mechanical linkages arrangement.
+
+***
+**Components:**
+*  Metal connecting links 
+*   Metal Frame
+*  Metal Crank
+*  DC motor
+*  Power source
+* Bearings
+*  Bolts
