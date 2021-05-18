@@ -66,3 +66,13 @@ mechanical linkages arrangement.
 *  Power source
 * Bearings
 *  Bolts
+
+***
+**REFERENCES:**
+ 1. Theory of Machines, S.S. Rattan, Tata McGraw Hill 
+  Publishers, 3rd Edition, 2013. >
+1.  Kinematics and dynamics of machinery, R.L Norton, 
+  Tata McGraw Hill Publishers,1st Edition, 2009. 
+1.  http://www.mekanizmalar.com/transport01.html
+1.  http://projectseminars.org/report-box-transportmechanism-project-report-in-pdf
+1.  http://en.wikipedia.org/wiki/Crank_(mechanism
